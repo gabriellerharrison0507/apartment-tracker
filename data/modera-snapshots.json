@@ -5490,5 +5490,26 @@
         "leaseTerm": 15
       }
     }
+  },
+  {
+    "date": "12/9/2026",
+    "units": {
+      "811": {
+        "plan": "B06",
+        "sqft": 1495,
+        "availDate": "2026-12-08",
+        "minRent": 3738,
+        "floor": 8,
+        "leaseTerm": 13
+      },
+      "912": {
+        "plan": "B04",
+        "sqft": 1350,
+        "availDate": "2026-12-08",
+        "minRent": 3973,
+        "floor": 9,
+        "leaseTerm": 13
+      }
+    }
   }
 ]
