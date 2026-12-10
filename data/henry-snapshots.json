@@ -22333,5 +22333,115 @@
         "leaseTerm": 15
       }
     }
+  },
+  {
+    "date": "12/10/2026",
+    "units": {
+      "509": {
+        "plan": "A1",
+        "sqft": 664,
+        "availDate": "2026-08-07",
+        "minRent": 2005,
+        "leaseTerm": 15
+      },
+      "477": {
+        "plan": "A3",
+        "sqft": 722,
+        "availDate": "2026-09-11",
+        "minRent": 1587,
+        "leaseTerm": 15
+      },
+      "677": {
+        "plan": "A3",
+        "sqft": 722,
+        "availDate": "2026-09-29",
+        "minRent": 1624,
+        "leaseTerm": 15
+      },
+      "777": {
+        "plan": "A3",
+        "sqft": 722,
+        "availDate": "2026-10-07",
+        "minRent": 1692,
+        "leaseTerm": 15
+      },
+      "516": {
+        "plan": "A4",
+        "sqft": 813,
+        "availDate": "2026-10-05",
+        "minRent": 2114,
+        "leaseTerm": 15
+      },
+      "101": {
+        "plan": "A7",
+        "sqft": 839,
+        "availDate": "2026-10-27",
+        "minRent": 2014,
+        "leaseTerm": 15
+      },
+      "706": {
+        "plan": "A2",
+        "sqft": 710,
+        "availDate": "2026-10-30",
+        "minRent": 1868,
+        "leaseTerm": 15
+      },
+      "201": {
+        "plan": "A7",
+        "sqft": 839,
+        "availDate": "2026-11-22",
+        "minRent": 2119,
+        "leaseTerm": 15
+      },
+      "710": {
+        "plan": "A2",
+        "sqft": 710,
+        "availDate": "2026-11-28",
+        "minRent": 2039,
+        "leaseTerm": 15
+      },
+      "574": {
+        "plan": "A2",
+        "sqft": 710,
+        "availDate": "2026-12-04",
+        "minRent": 1957,
+        "leaseTerm": 13
+      },
+      "431": {
+        "plan": "A2",
+        "sqft": 710,
+        "availDate": "2026-12-31",
+        "minRent": 2073,
+        "leaseTerm": 12
+      },
+      "764": {
+        "plan": "A2",
+        "sqft": 710,
+        "availDate": "2027-01-01",
+        "minRent": 2063,
+        "leaseTerm": 12
+      },
+      "527": {
+        "plan": "A2",
+        "sqft": 710,
+        "availDate": "2027-01-15",
+        "minRent": 2082,
+        "leaseTerm": 13
+      },
+      "522": {
+        "plan": "A2",
+        "sqft": 710,
+        "availDate": "2027-01-31",
+        "minRent": 1939,
+        "leaseTerm": 15
+      },
+      "576": {
+        "plan": "A2",
+        "sqft": 710,
+        "availDate": "2027-01-31",
+        "minRent": 1939,
+        "leaseTerm": 15
+      }
+    }
   }
 ]
