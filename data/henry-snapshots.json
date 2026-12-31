@@ -24370,5 +24370,101 @@
         "leaseTerm": 15
       }
     }
+  },
+  {
+    "date": "12/31/2026",
+    "units": {
+      "509": {
+        "plan": "A1",
+        "sqft": 664,
+        "availDate": "2026-08-07",
+        "minRent": 2057,
+        "leaseTerm": 15
+      },
+      "477": {
+        "plan": "A3",
+        "sqft": 722,
+        "availDate": "2026-09-11",
+        "minRent": 1639,
+        "leaseTerm": 15
+      },
+      "677": {
+        "plan": "A3",
+        "sqft": 722,
+        "availDate": "2026-09-29",
+        "minRent": 1676,
+        "leaseTerm": 15
+      },
+      "777": {
+        "plan": "A3",
+        "sqft": 722,
+        "availDate": "2026-10-07",
+        "minRent": 1745,
+        "leaseTerm": 15
+      },
+      "764": {
+        "plan": "A2",
+        "sqft": 710,
+        "availDate": "2026-12-21",
+        "minRent": 2109,
+        "leaseTerm": 13
+      },
+      "428": {
+        "plan": "A2",
+        "sqft": 710,
+        "availDate": "2026-12-31",
+        "minRent": 2005,
+        "leaseTerm": 12
+      },
+      "513": {
+        "plan": "A7",
+        "sqft": 839,
+        "availDate": "2027-01-08",
+        "minRent": 2581,
+        "leaseTerm": 12
+      },
+      "574": {
+        "plan": "A2",
+        "sqft": 710,
+        "availDate": "2026-12-04",
+        "minRent": 2019,
+        "leaseTerm": 15
+      },
+      "511": {
+        "plan": "A1",
+        "sqft": 664,
+        "availDate": "2027-01-30",
+        "minRent": 2266,
+        "leaseTerm": 15
+      },
+      "522": {
+        "plan": "A2",
+        "sqft": 710,
+        "availDate": "2027-01-31",
+        "minRent": 2019,
+        "leaseTerm": 15
+      },
+      "667": {
+        "plan": "A5",
+        "sqft": 768,
+        "availDate": "2027-02-12",
+        "minRent": 2062,
+        "leaseTerm": 15
+      },
+      "324": {
+        "plan": "A2",
+        "sqft": 710,
+        "availDate": "2027-02-22",
+        "minRent": 2131,
+        "leaseTerm": 15
+      },
+      "473": {
+        "plan": "A5",
+        "sqft": 768,
+        "availDate": "2027-03-03",
+        "minRent": 1967,
+        "leaseTerm": 15
+      }
+    }
   }
 ]
